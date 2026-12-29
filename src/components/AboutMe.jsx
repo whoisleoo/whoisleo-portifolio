@@ -73,7 +73,7 @@ function Work() {
                     <FadeContent delay={1200} duration={1500} blur={true}>
                     <div className="flex justify-center hover:cursor-none hover:saturate-150 transition-all duration-300">
                         <TiltedCard
-                            imageSrc="/eudevdd.jpg"
+                            imageSrc="/eujpeg.jpg"
                             altText="Leonardo Marconato"
                             captionText="STOP TOUCHING ME!"
                             containerHeight="600px"
